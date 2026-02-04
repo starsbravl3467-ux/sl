@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background-light: #f9fafb;
+  --background-dark: #000000;
+}
+
+html {
+  transition: background-color 0.3s ease;
+}
+
+html.light {
+  background-color: var(--background-light);
+}
+
+html.dark {
+  background-color: var(--background-dark);
+}
